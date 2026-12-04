@@ -1,0 +1,11 @@
+{
+  "name": "mimetic",
+  "version": "1.0.0",
+  "description": "Find what's costing your site sales: audits for checkout, tracking and consent, SEO and AI-crawler access, ranked by cost, with fixes as pull requests. Plus your GA4, Search Console and ad data.",
+  "mcpServers": {
+    "mimetic": {
+      "httpUrl": "https://mcp.trymimetic.com/mcp?toolsets=diagnose,data"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
