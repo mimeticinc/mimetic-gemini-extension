@@ -19,3 +19,7 @@ It loads Mimetic's `diagnose` and `data` toolsets by default. See the [MCP docs]
 ## License
 
 MIT
+
+## Also by Mimetic
+
+- [Confs.ai](https://confs.ai/events/ai) — curated calendar of AI, tech, founder, and conference side events across 35 cities (also available via [MCP](https://confs.ai/agents)).
